@@ -4,19 +4,19 @@
 This project implements a simple task management system using SQLite.
 Structure:
   Python modules:
-    - connect.py
-    - main.py
-    - sql_queries.py
-    - seed.py
-    - create_db.py
+  - connect.py
+  - main.py
+  - sql_queries.py
+  - seed.py
+  - create_db.py
   SQL:
-    - queries.sql
-    - create_tables.sql
+  - queries.sql
+  - create_tables.sql
   Database:
-    - goit_ds_hw_02.db
-    - salary.db
-    - users.db
-    - tasks.db
+  - goit_ds_hw_02.db
+  - salary.db
+  - users.db
+  - tasks.db
     
 The database contains users, tasks, and task statuses with proper relationships and constraints.
 
