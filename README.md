@@ -14,9 +14,6 @@ Structure:
   - create_tables.sql
   ### Database:
   - goit_ds_hw_02.db
-  - salary.db
-  - users.db
-  - tasks.db
     
 The database contains users, tasks, and task statuses with proper relationships and constraints.
 
